@@ -1,0 +1,15 @@
+code {
+    background-color: #f8f9fa;
+    padding: 3px 6px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #c9a500;
+}
+
+.btn-yellow {
+    background-color: #c9a500;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+}

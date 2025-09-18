@@ -1,0 +1,48 @@
+
+        body {
+            background: linear-gradient(180deg, #FFD600 0%, #222 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .login-box {
+            background: #222;
+            color: #FFD600;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+            padding: 2.5rem 2rem 2rem 2rem;
+            min-width: 340px;
+        }
+        .login-box .form-control {
+            background: #333;
+            color: #FFD600;
+            border: 1px solid #FFD600;
+        }
+        .login-box .form-control:focus {
+            background: #222;
+            color: #FFD600;
+            border-color: #FFD600;
+            box-shadow: none;
+        }
+        .btn-yellow {
+            background: #FFD600;
+            color: #222;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            padding: 0.6rem 1.2rem;
+            width: 100%;
+            transition: background 0.2s, color 0.2s;
+        }
+        .btn-yellow:hover {
+            background: #CBA900;
+            color: #fff;
+        }
+        .login-title {
+            font-size: 1.7rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            color: #FFD600;
+            text-align: center;
+        }

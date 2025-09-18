@@ -1,0 +1,7 @@
+.table-reviews th {
+    background: #FFD600;
+    color: #222;
+}
+.table-reviews td {
+    vertical-align: middle;
+}

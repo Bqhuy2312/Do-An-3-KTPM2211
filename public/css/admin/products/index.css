@@ -1,0 +1,45 @@
+.product-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+.product-header .form-inline {
+    display: flex;
+    gap: 1rem;
+}
+.btn-yellow {
+    background: #FFD600;
+    color: #222;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 0.5rem 1.2rem;
+    transition: background 0.2s;
+}
+.btn-yellow:hover {
+    background: #FFC400;
+    color: #000;
+}
+.table-products th {
+    background: #FFD600;
+    color: #222;
+}
+.table-products td {
+    vertical-align: middle;
+}
+
+.pagination {
+    justify-content: center;
+}
+
+.page-item.active .page-link {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #000;
+}
+
+.page-link {
+    color: #6c757d;
+}

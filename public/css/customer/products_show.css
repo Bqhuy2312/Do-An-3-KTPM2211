@@ -1,0 +1,40 @@
+.rating {
+    display: inline-block;
+    unicode-bidi: bidi-override;
+    direction: rtl;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    font-size: 1.5rem;
+    color: #ddd;
+    cursor: pointer;
+}
+
+.rating input:checked ~ label,
+.rating label:hover,
+.rating label:hover ~ label {
+    color: #ffc107;
+}
+
+.rating input:checked + label:hover,
+.rating input:checked ~ label:hover,
+.rating label:hover ~ input:checked ~ label,
+.rating input:checked ~ label:hover ~ label {
+    color: #ffc107;
+}
+
+.btn-yellow {
+    background-color: #FFD600 !important;
+    color: #222 !important;
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-weight: bold;
+}
+.btn-yellow:hover {
+    background-color: #CBA900 !important;
+    color: #fff !important;
+}

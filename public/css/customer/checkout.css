@@ -1,0 +1,38 @@
+.checkout-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.checkout-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #c9a500;
+    margin-bottom: 20px;
+}
+
+.table th {
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.btn-yellow {
+    background-color: #c9a500;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 30px;
+    transition: all 0.3s;
+}
+
+.btn-yellow:hover {
+    background-color: #b09000;
+}

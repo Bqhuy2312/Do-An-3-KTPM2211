@@ -1,0 +1,69 @@
+.order-detail {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.order-detail h2 {
+    color: #222;
+    border-left: 6px solid #FFD600;
+    padding-left: 12px;
+    font-weight: bold;
+}
+
+.order-detail p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.order-detail label {
+    font-weight: bold;
+    color: #222;
+}
+
+.order-detail select {
+    border: 1px solid #FFD600;
+    border-radius: 6px;
+    padding: 6px;
+    background-color: #fff;
+    color: #222;
+}
+
+.order-detail .btn-yellow {
+    background-color: #FFD600;
+    color: #222;
+    border: none;
+    padding: 8px 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.order-detail .btn-yellow:hover {
+    background-color: #CBA900;
+    color: #fff;
+}
+
+.order-detail .list-group-item {
+    background-color: #f8f9fa;
+    border: none;
+    border-bottom: 1px solid #eee;
+}
+
+.btn-danger {
+    background: #FF3B30;
+    color: #222;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    padding: 0.7rem 1.2rem;
+    font-size: 1.2rem;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.btn-danger:hover {
+    background: rgb(220, 57, 57);
+    color: #fff;
+}

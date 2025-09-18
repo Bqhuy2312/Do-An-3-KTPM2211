@@ -1,0 +1,134 @@
+.orders-list {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.orders-list h2 {
+    color: #222;
+    border-left: 6px solid #FFD600;
+    padding-left: 12px;
+    font-weight: bold;
+}
+
+.orders-list table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.orders-list th {
+    background-color: #FFD600;
+    color: #222;
+    padding: 10px;
+    text-align: left;
+}
+
+.orders-list td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.orders-list .btn-primary {
+    background-color: #FFD600;
+    color: #222;
+    border: none;
+}
+
+.orders-list .btn-danger {
+    background-color: #222;
+    color: #FFD600;
+    border: none;
+}
+
+.orders-list .btn:hover {
+    opacity: 0.9;
+}
+
+.table-orders th {
+    background: #FFD600;
+    color: #222;
+}
+.table-orders td {
+    vertical-align: middle;
+}
+.card.filter-card {
+    border: 1px solid #dee2e6;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.filter-card .card-body {
+    padding: 1rem;
+}
+
+
+.pagination {
+    --bs-pagination-color: #222;
+    --bs-pagination-bg: #FFD600;
+    --bs-pagination-border-color: #dee2e6;
+    --bs-pagination-hover-color: #FFD600;
+    --bs-pagination-hover-bg: #222;
+    --bs-pagination-hover-border-color: #222;
+    --bs-pagination-focus-color: #FFD600;
+    --bs-pagination-focus-bg: #222;
+    --bs-pagination-focus-box-shadow: 0 0 0 0.25rem rgba(34, 34, 34, 0.25);
+    --bs-pagination-active-color: #FFD600;
+    --bs-pagination-active-bg: #222;
+    --bs-pagination-active-border-color: #222;
+    --bs-pagination-disabled-color: #6c757d;
+    --bs-pagination-disabled-bg: #e9ecef;
+    --bs-pagination-disabled-border-color: #dee2e6;
+}
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
+.page-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 38px;
+}
+
+.pagination li {
+    margin: 0 5px;
+}
+
+.pagination a, 
+.pagination span {
+    color: #222;
+    background-color: #FFD600;
+    border: 1px solid #dee2e6;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.pagination .active span {
+    background-color: #222;
+    color: #FFD600;
+    border-color: #222;
+}
+
+.pagination .disabled span {
+    color: #6c757d;
+    background-color: #e9ecef;
+    border-color: #dee2e6;
+}
+
+.pagination a:hover {
+    background-color: #222;
+    color: #FFD600;
+}
+/* Responsive cho bộ lọc */
+@media (max-width: 768px) {
+    .filter-card .col-md-3, 
+    .filter-card .col-md-2 {
+        margin-bottom: 1rem;
+    }
+}
